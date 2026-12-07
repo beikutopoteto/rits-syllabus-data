@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T00:13:39.202254+00:00",
+  "lastUpdated": "2026-12-07T01:02:18.226465+00:00",
   "year": 2026,
   "faculty": "政策科学部",
   "totalCourses": 839,
@@ -730,7 +730,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RyM4QAK/202651487",
-      "room": ""
+      "room": "AS468セミナールーム/AS468セミナールーム"
     },
     {
       "code": "51489",
@@ -5943,7 +5943,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxpMQAS/202654648",
-      "room": "AC130講義室"
+      "room": "AN310講義室"
     },
     {
       "code": "51200",

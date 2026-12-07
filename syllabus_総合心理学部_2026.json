@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T00:01:51.081498+00:00",
+  "lastUpdated": "2026-12-07T00:48:39.370252+00:00",
   "year": 2026,
   "faculty": "総合心理学部",
   "totalCourses": 644,
@@ -483,7 +483,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxbnQAC/202654571",
-      "room": ""
+      "room": "AC130講義室"
     },
     {
       "code": "54290",
@@ -548,7 +548,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxErQAK/202654362",
-      "room": ""
+      "room": "AC432セミナールーム"
     },
     {
       "code": "17121",
@@ -4318,7 +4318,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxpMQAS/202654648",
-      "room": "AC130講義室"
+      "room": "AN310講義室"
     },
     {
       "code": "54057",

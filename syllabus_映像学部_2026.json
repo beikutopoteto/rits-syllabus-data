@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T00:04:47.980323+00:00",
+  "lastUpdated": "2026-12-07T00:52:43.734082+00:00",
   "year": 2026,
   "faculty": "映像学部",
   "totalCourses": 747,
@@ -613,7 +613,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003Rw7RQAS/202617121",
-      "room": ""
+      "room": "OIC"
     },
     {
       "code": "54531",
@@ -639,7 +639,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxpLQAS/202654589",
-      "room": ""
+      "room": "AN110講義室"
     },
     {
       "code": "54484",
@@ -5436,7 +5436,7 @@
       "language": "日本語",
       "credits": "2",
       "syllabusUrl": "https://syllabus.ritsumei.ac.jp/syllabus/s/r-syllabus/a0ifD000003RxpMQAS/202654648",
-      "room": "AC130講義室"
+      "room": "AN310講義室"
     },
     {
       "code": "13002",
